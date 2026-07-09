@@ -1,0 +1,29 @@
+[
+  {
+    "run_id": 101,
+    "workflow": "ci",
+    "tests": [
+      {"name": "tests/test_api.py::test_health", "status": "pass"},
+      {"name": "tests/test_api.py::test_rate_limit", "status": "fail"},
+      {"name": "tests/test_db.py::test_migrate", "status": "pass"}
+    ]
+  },
+  {
+    "run_id": 102,
+    "workflow": "ci",
+    "tests": [
+      {"name": "tests/test_api.py::test_health", "status": "pass"},
+      {"name": "tests/test_api.py::test_rate_limit", "status": "pass"},
+      {"name": "tests/test_db.py::test_migrate", "status": "pass"}
+    ]
+  },
+  {
+    "run_id": 103,
+    "workflow": "ci",
+    "tests": [
+      {"name": "tests/test_api.py::test_health", "status": "pass"},
+      {"name": "tests/test_api.py::test_rate_limit", "status": "fail"},
+      {"name": "tests/test_db.py::test_migrate", "status": "pass"}
+    ]
+  }
+]
